@@ -12,13 +12,22 @@ const paleta = b => { const c = BIO[b].c; return { k: b, c, hoja: c[7], suelo: c
 const sy = x => { const f = lim(x / TM.dx, 0, 158.999), i = Math.floor(f); if (TM.mar) return Math.sin(x * .011 + tiempo * .9) * 5; return -(mez(TM.P[i], TM.P[i + 1], suave(f - i)) + (ruido(x / 170, 5) - .5) * 20); };
 const px = () => S.x * TM.tr.W;
 
+// Secretos: nadie los anuncia y nada depende de ellos. Cada uno pasa una sola vez por partida.
+let quieto = 0; const secreto = (k, t, si) => { if (!si || (S.sec ||= {})[k]) return; S.sec[k] = 1; S.animo = Math.min(100, S.animo + 12); Son.motivo('carta'); aviso(t, 8000); guardar(); };
+function secretos(dt, tr, km0) { quieto = vel || UI.abierto ? 0 : quieto + dt; const h = new Date(), f = fecha(), la = lugarEn(tr, S.x)[0];
+  secreto('pajaro', T('Un pájaro se le paró en el morral. Si lo cuenta, no se lo van a creer.'), quieto > 45 && !TM.mar);
+  secreto('mitad', T('Acaba de cruzar la mitad del mundo. No se siente nada. En el margen de un sobre, Aurora anotó: «aquí tampoco».'), vel && !S.vuelta && la > 0 && tr.b > 30 && tr.b < 60);
+  secreto('meegan', T('Kilómetro 30.608: hasta aquí llegó la cuenta de George Meegan, el hombre que hizo a pie su propio camino. Salude.'), km0 < 30608 && S.km >= 30608);
+  secreto('ano', T('Es primero de enero en algún pueblo de este camino. Alguien, lejos, brindó por usted sin saber su nombre.'), f.getUTCMonth() === 0 && f.getUTCDate() === 1 && vel);
+  secreto('agosto', T('Hoy es 9 de agosto. Un día como hoy, Aurora llegó a donde se acaba la tierra.'), h.getMonth() === 7 && h.getDate() === 9); }
 function paso(dt) { tiempo += dt; Musica.paso(dt); if (modo !== 'camino') { fase += dt * (modo === 'inicio' ? 5.2 : 0); if (modo === 'inicio') { S.x = (S.x + dt * .0032) % .9; vel = 1; } return; }
   const V = vehAhora(), tr = TM.tr, cl = clima(tr, S.x), x = px(), pen = (sy(x + 30) - sy(x - 30)) / 60, sub = lim(1 + pen * 1.1, .55, 1.25); if (S.aj.solo && !UI.abierto) { if (cerca?.t === 'gente' && !cerca.ya) { actuar(); return; } andar = true; }
   let obj = andar && !UI.abierto ? V.v * (prisa ? 1.75 : 1) * sub * (S.cuerpo < 12 ? .6 : 1) * (S.animo > 70 ? 1.08 : 1) * (con('graca') ? 1.25 : 1) : 0; vel = mez(vel, obj, 1 - Math.exp(-dt * 6)); if (vel < .01) vel = 0;
-  if (vel) { const d = vel * 112 * dt, u = d / tr.W, km = u * tr.km; S.x = Math.min(1, S.x + u); fase += d * .058; S.km += km; S.dia += km / V.dia; S.hora = (S.hora + dt * .125 * Math.max(1, vel * .7)) % 24; const fr = cl.t < 4 && !S.util.includes('ruana') && S.look.abrigo !== 9 ? 1.35 : 1; S.cuerpo = Math.max(0, S.cuerpo - d * .0062 / Math.max(1, V.v * .8) * (prisa && V.v < 1.2 ? 1.5 : 1) * (pen < -.12 ? 1.3 : 1) * fr * (con('ruth') ? .75 : 1)); S.animo = lim(S.animo - d * .0021 * (con('odile') ? .6 : 1) + (con('kilometro') ? d * .0016 : 0) + (Musica.suena() ? d * .0022 : 0), 0, 100);
+  const km0 = S.km; if (vel) { const d = vel * 112 * dt, u = d / tr.W, km = u * tr.km; S.x = Math.min(1, S.x + u); fase += d * .058; S.km += km; S.dia += km / V.dia; S.hora = (S.hora + dt * .125 * Math.max(1, vel * .7)) % 24; const fr = cl.t < 4 && !S.util.includes('ruana') && S.look.abrigo !== 9 ? 1.35 : 1; S.cuerpo = Math.max(0, S.cuerpo - d * .0062 / Math.max(1, V.v * .8) * (prisa && V.v < 1.2 ? 1.5 : 1) * (pen < -.12 ? 1.3 : 1) * fr * (con('ruth') ? .75 : 1)); S.animo = lim(S.animo - d * .0021 * (con('odile') ? .6 : 1) + (con('kilometro') ? d * .0016 : 0) + (Musica.suena() ? d * .0022 : 0), 0, 100);
     golpeP += d; if (golpeP > 54 && !TM.mar && V.v < 1.2) { golpeP = 0; const b = tr.bioB; Son.golpe(cl.nieve ? 1500 : b === 'sal' || b === 'hielo' ? 2200 : b === 'desierto' ? 900 : 480, .055, .08); }
     if (S.cuerpo < 34) { const c = ['guiso', 'pan', 'fruta', 'te'].find(k => S.cosas[k]); if (c) { comer(c); aviso(T('Comió algo sin parar: {x}.', { x: T(COSAS[c].n).toLowerCase() })); } else if (S.cuerpo < 12 && !TM.hambre) { TM.hambre = 1; aviso(T('Va sin fuerzas. Acampe o busque algo de comer: nadie se queda en el camino.')); } } guardar(); }
   else S.hora = (S.hora + dt * .02) % 24;
+  secretos(dt, tr, km0);
   camX = mez(camX, x, 1 - Math.exp(-dt * 5)); if (modo === 'camino' && !UI.foto) pan *= Math.exp(-dt * 4);
   cerca = null; for (const o of TM.obs) if (!o.ya && Math.abs(o.x - x) < 74 && (!cerca || Math.abs(o.x - x) < Math.abs(cerca.x - x))) cerca = o; if (cerca?.t === 'coge' && (S.aj.solo || V.v > 1.2)) { actuar(); cerca = null; }
   const so = sol(cl.la), tarde = S.hora > so.pone + 1 || S.hora < so.sale - 1; if (tarde && !avisoNoche && S.hora > 12 && !TM.mar) { avisoNoche = 1; aviso(T('Cae la noche. Buen momento para acampar.')); }
