@@ -1,0 +1,6 @@
+// Arma docs/HISTORIA.md, la historia para leer, con los textos del propio juego. node tools/historia.mjs
+import fs from 'node:fs'; import path from 'node:path'; const R = path.join(import.meta.dirname, '..'), L = f => fs.readFileSync(path.join(R, f), 'utf8');
+const ruta = JSON.parse(L('datos/ruta.json')).paradas, T = Object.fromEntries(L('src/contenido/es.txt').split(/^@/m).slice(1).map(b => { const i = b.indexOf('\n'); return [+b.slice(0, i), b.slice(i + 1).trim().split('|').map(x => x.trim())]; }));
+const G = L('src/mundo.js'), TEMP = eval(/const TEMP = (\[.*?\]);/s.exec(G)[1]), OBJ = eval('(' + /const OBJ = (\{.*?\});/s.exec(G)[1] + ')'), OBJN = eval('(' + /const OBJN = (\{.*?\});/s.exec(G)[1] + ')'), PAIS = eval('(' + /const PAIS = (\{.*?\});/s.exec(G)[1] + ')'), PRO = L('docs/historia-marco.md').split('\n---\n');
+let o = PRO[0] + '\n'; ruta.forEach((p, i) => { const t = T[i]; if (i && (i - 1) % 10 === 0) o += `\n## ${TEMP[(i - 1) / 10]}\n`; o += `\n### ${i}. ${p.n}, ${PAIS[p.p] || p.p}\n\n${i ? `**A ${t[0].replace(/^A /, '')}**\n\n> ${t[1]}\n` : ''}\n${t[2]}\n${OBJ[i] ? `\n*Se gana: ${OBJN[OBJ[i]].toLowerCase()}.*\n` : ''}`; });
+fs.writeFileSync(path.join(R, 'docs/HISTORIA.md'), o + '\n' + PRO[1]); console.log('historia', o.length);

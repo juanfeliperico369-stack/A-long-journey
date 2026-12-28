@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' }
+def pkg = new groovy.json.JsonSlurper().parse(file('../../package.json'))
+def v = pkg.version.tokenize('.')*.toInteger()
+def llave = System.getenv('ALJ_LLAVE')
+android {
+    namespace 'com.onezero.alongjourney'
+    compileSdk 36
+    defaultConfig { applicationId 'com.onezero.alongjourney'; minSdk 24; targetSdk 36; versionName pkg.version; versionCode v[0] * 10000 + v[1] * 100 + v[2] }
+    // La llave nunca va en el repositorio: llega por variables de entorno (docs/LLAVES-Y-SECRETOS.md).
+    signingConfigs { if (llave) oficial { storeFile file(llave); storePassword System.getenv('ALJ_CLAVE'); keyAlias 'alongjourney'; keyPassword System.getenv('ALJ_CLAVE') } }
+    buildTypes {
+        debug { applicationIdSuffix '.prueba'; versionNameSuffix '-prueba' }
+        release { minifyEnabled true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'reglas.pro'; if (llave) signingConfig signingConfigs.oficial }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { checkReleaseBuilds false; checkOnly 'NewApi', 'InlinedApi', 'MissingPermission'; abortOnError true }
+}
+// El juego es el mismo HTML de la web: se copia al armar.
+tasks.register('juego', Copy) { from('../../dist/a-long-journey.html') { rename { 'index.html' } }; into 'src/main/assets' }
+preBuild.dependsOn 'juego'

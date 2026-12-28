@@ -1,0 +1,3 @@
+// Prepara escritorio/juego/ con el juego ya compilado y pone la misma versión.
+import fs from 'node:fs'; import path from 'node:path'; const R = path.join(import.meta.dirname, '..'), D = R + '/escritorio/juego'; fs.rmSync(D, { recursive: true, force: true }); fs.mkdirSync(D, { recursive: true }); fs.copyFileSync(R + '/dist/a-long-journey.html', D + '/index.html');
+const v = JSON.parse(fs.readFileSync(R + '/package.json')).version, P = R + '/escritorio/package.json', j = JSON.parse(fs.readFileSync(P)); if (j.version !== v) { j.version = v; fs.writeFileSync(P, JSON.stringify(j, null, 2)); } console.log('escritorio listo', v);

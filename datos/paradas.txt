@@ -1,0 +1,101 @@
+Puerto Argentino / Stanley|FK|-51.692|-57.86|tierra|costa|faro
+Ushuaia|AR|-54.805|-68.303|mar|mar|faro|-52.6,-60;-54.9,-65
+Punta Arenas|CL|-53.163|-70.917|tierra|estepa|casas|-53.296,-70.366
+Puerto Natales|CL|-51.728|-72.506|tierra|estepa|muelle
+El Calafate|AR|-50.339|-72.265|tierra|estepa|glaciar
+El Chaltén|AR|-49.331|-72.886|tierra|lenga|agujas
+Perito Moreno|AR|-46.593|-70.93|tierra|estepa|manos
+Coyhaique|CL|-45.571|-72.068|tierra|lenga|puente
+Futaleufú|CL|-43.186|-71.866|tierra|lenga|puente
+Bariloche|AR|-41.134|-71.308|tierra|lenga|iglesia
+Temuco|CL|-38.739|-72.598|tierra|araucaria|volcan
+Valparaíso|CL|-33.046|-71.62|tierra|campo|cerros
+Santiago|CL|-33.447|-70.673|tierra|campo|ciudad
+Mendoza|AR|-32.89|-68.845|tierra|andes|viñas
+Córdoba|AR|-31.42|-64.188|tierra|pampa|iglesia
+Rosario|AR|-32.947|-60.64|tierra|pampa|puente
+Buenos Aires|AR|-34.604|-58.382|tierra|pampa|obelisco
+Colonia del Sacramento|UY|-34.471|-57.844|mar|mar|faro|-34.55,-58.2
+Montevideo|UY|-34.905|-56.18|tierra|pampa|ciudad
+Cabo Polonio|UY|-34.38|-53.85|tierra|costa|faro
+Porto Alegre|BR|-30.033|-51.22|tierra|pampa|ciudad
+Florianópolis|BR|-27.595|-48.548|tierra|costa|puente
+Curitiba|BR|-25.43|-49.271|tierra|araucaria|tren
+São Paulo|BR|-23.55|-46.633|tierra|selva|ciudad
+Foz do Iguaçu|BR|-25.54|-54.585|tierra|selva|cascada
+Asunción|PY|-25.282|-57.635|tierra|chaco|casas
+Filadelfia|PY|-22.35|-60.03|tierra|chaco|molino
+Santa Cruz de la Sierra|BO|-17.783|-63.182|tierra|chaco|iglesia
+Sucre|BO|-19.048|-65.26|tierra|andes|iglesia
+Potosí|BO|-19.584|-65.753|tierra|puna|cerro
+Uyuni|BO|-20.46|-66.825|tierra|sal|trenes
+Oruro|BO|-17.967|-67.115|tierra|puna|mascara
+La Paz|BO|-16.5|-68.133|tierra|puna|cable
+Copacabana|BO|-16.166|-69.086|tierra|puna|lago
+Puno|PE|-15.84|-70.021|tierra|puna|totora
+Cusco|PE|-13.517|-71.978|tierra|andes|muro
+Ayacucho|PE|-13.16|-74.224|tierra|andes|iglesia
+Lima|PE|-12.046|-77.043|tierra|desierto|ciudad
+Huaraz|PE|-9.53|-77.528|tierra|andes|agujas
+Trujillo|PE|-8.112|-79.029|tierra|desierto|adobe
+Piura|PE|-5.195|-80.633|tierra|desierto|casas
+Loja|EC|-3.993|-79.204|tierra|andes|iglesia
+Cuenca|EC|-2.9|-79.005|tierra|andes|iglesia
+Riobamba|EC|-1.673|-78.648|tierra|paramo|volcan
+Quito|EC|-0.18|-78.468|tierra|paramo|mitad
+Ipiales|CO|0.828|-77.644|tierra|paramo|lajas
+Popayán|CO|2.444|-76.614|tierra|andes|iglesia
+Cali|CO|3.451|-76.532|tierra|campo|ciudad
+Salento|CO|4.637|-75.57|tierra|cafe|palmas
+Jardín|CO|5.598|-75.819|tierra|cafe|iglesia
+Medellín|CO|6.244|-75.574|tierra|cafe|cable
+Bogotá|CO|4.71|-74.072|tierra|cafe|ciudad
+Barichara|CO|6.634|-73.223|tierra|andes|iglesia
+Cúcuta|CO|7.894|-72.504|tierra|paramo|puente
+Mérida|VE|8.598|-71.145|tierra|paramo|cable
+Caracas|VE|10.49|-66.88|tierra|campo|ciudad
+Ciudad Bolívar|VE|8.122|-63.55|tierra|llano|puente
+Santa Elena de Uairén|VE|4.602|-61.11|tierra|sabana|tepuy
+Lethem|GY|3.38|-59.797|tierra|sabana|casas
+Georgetown|GY|6.805|-58.155|tierra|selva|madera
+Paramaribo|SR|5.852|-55.203|tierra|selva|madera
+Cayena|GF|4.922|-52.313|tierra|selva|cohete
+Puerto España|TT|10.65|-61.51|mar|mar|tambores|6,-52;10.9,-60.2
+Saint George's|GD|12.053|-61.752|mar|mar|fuerte
+Kingstown|VC|13.157|-61.225|mar|mar|volcan|12.6,-61.6
+Bridgetown|BB|13.097|-59.616|mar|mar|faro
+Castries|LC|14.01|-60.99|mar|mar|pitones
+Roseau|DM|15.301|-61.388|mar|mar|volcan|14.5,-61.4
+Saint John's|AG|17.121|-61.846|mar|mar|fuerte|16.2,-62.1
+Basseterre|KN|17.296|-62.722|mar|mar|fuerte
+Santo Domingo|DO|18.472|-69.883|mar|mar|fuerte|17.6,-66
+Cabo Haitiano|HT|19.758|-72.204|tierra|campo|citadela
+Nasáu|BS|25.047|-77.355|mar|mar|faro|21,-73;24,-76
+La Habana|CU|23.14|-82.355|mar|mar|malecon|24,-80
+Kingston|JM|17.968|-76.793|mar|mar|tambores|21.7,-85.3;18.5,-79
+Cartagena|CO|10.423|-75.55|mar|mar|fuerte|14,-76
+Capurganá|CO|8.634|-77.347|mar|costa|muelle|9.4,-76.1
+Ciudad de Panamá|PA|8.952|-79.535|mar|costa|canal|9.5,-78.6;9.35,-78.97
+San José|CR|9.933|-84.08|tierra|nubosa|volcan
+Granada|NI|11.93|-85.956|tierra|nubosa|volcan
+Tegucigalpa|HN|14.099|-87.206|tierra|campo|iglesia
+Suchitoto|SV|13.938|-89.028|tierra|campo|iglesia
+Antigua Guatemala|GT|14.557|-90.734|tierra|nubosa|volcan
+San Ignacio|BZ|17.157|-89.071|tierra|selva|piramide
+Palenque|MX|17.51|-91.982|tierra|selva|piramide
+Oaxaca|MX|17.061|-96.725|tierra|campo|mercado
+Ciudad de México|MX|19.433|-99.133|tierra|campo|ciudad
+Guanajuato|MX|21.018|-101.258|tierra|campo|cerros
+Real de Catorce|MX|23.69|-100.887|tierra|desierto|adobe
+Creel|MX|27.752|-107.635|tierra|desierto|tren
+Ciudad Juárez|MX|31.69|-106.425|tierra|desierto|puente
+Santa Fe|US|35.687|-105.938|tierra|mesa|adobe
+Kayenta|US|36.728|-110.255|tierra|mesa|mesas
+Missoula|US|46.872|-113.994|tierra|pinos|tren
+Banff|CA|51.178|-115.571|tierra|pinos|agujas
+Dawson Creek|CA|55.76|-120.236|tierra|pinos|kmcero
+Whitehorse|CA|60.721|-135.057|tierra|taiga|barco
+Dawson City|CA|64.06|-139.433|tierra|taiga|casas
+Fairbanks|US|64.838|-147.716|tierra|taiga|aurora
+Deadhorse|US|70.2|-148.46|tierra|tundra|tubo
+Utqiaġvik|US|71.291|-156.789|nieve|hielo|ballena|70.2,-151;70.5,-154
