@@ -20,6 +20,6 @@ let _gt = 0; function guardar(ya) { clearTimeout(_gt); const f = () => { const D
 
 // --- Idioma: la llave es el texto en español. Lo que no esté traducido sale en español.
 let DIC = {}; const LENG = { es: 'Español', en: 'English', pt: 'Português', fr: 'Français', it: 'Italiano', de: 'Deutsch', ru: 'Русский', ja: '日本語', zh: '中文', hi: 'हिन्दी' };
-const T = (s, x) => { let r = DIC[s] || s; if (x) for (const k in x) r = r.replaceAll(`{${k}}`, x[k]); return r; };
-function ponerIdioma(l) { if (!LENG[l]) { const n = (navigator.language || 'es').slice(0, 2); l = LENG[n] ? n : 'en'; } S.aj.idioma = l; DIC = (typeof IDIOMAS !== 'undefined' && IDIOMAS[l]) || {}; document.documentElement.lang = l; armarCuento(l); }
+const T = (s, x) => { let r = DIC[s] || (S.aj.idioma !== 'es' && IDIOMAS.en?.[s]) || s; if (x) for (const k in x) r = r.replaceAll(`{${k}}`, x[k]); return r; };
+let PAIS0 = {}; function ponerIdioma(l) { if (!LENG[l]) { const n = (navigator.language || 'es').slice(0, 2); l = LENG[n] ? n : 'en'; } S.aj.idioma = l; DIC = (typeof IDIOMAS !== 'undefined' && IDIOMAS[l]) || {}; document.documentElement.lang = l; for (const k in PAIS0) { let n; try { n = new Intl.DisplayNames([l], { type: 'region' }).of(k); } catch { n = ''; } if (l !== 'es' && n && n !== k) DIC[PAIS0[k]] = n; } armarCuento(l); }
 const num = n => Math.round(n).toLocaleString(S.aj.idioma || 'es');

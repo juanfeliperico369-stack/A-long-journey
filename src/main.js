@@ -12,5 +12,5 @@ $('#f-par').onchange = async e => { const f = e.target.files[0]; e.target.value 
 addEventListener('resize', medir); document.addEventListener('visibilitychange', () => { if (document.hidden) { if (modo !== 'inicio') guardar(1); andar = false; Son.c?.suspend?.(); if (Musica.si) Son.c?.resume?.(); } else Son.c?.resume?.(); });
 window.atrasAndroid = () => { if (UI.abierto && UI.atras) { UI.atras(); return true; } if (UI.abierto) return true; if (modo === 'camino') { UI.telefono(); return true; } return false; };
 window.onerror = (m, f, l, c) => { console.error(m, l, c); };
-cargar(); ponerIdioma(S.aj.idioma); aplicar(); medir(); Musica.abrir(); S.xg = S.x; portada(); requestAnimationFrame(ciclo); if ('serviceWorker' in navigator && /^https?:/.test(location.protocol) && !window.ALJ && document.querySelector('link[rel=manifest]')) navigator.serviceWorker.register('sw.js').catch(() => {});
+cargar(); PAIS0 = { ...PAIS }; delete PAIS0.FK; ponerIdioma(S.aj.idioma); aplicar(); medir(); Musica.abrir(); S.xg = S.x; portada(); requestAnimationFrame(ciclo); if ('serviceWorker' in navigator && /^https?:/.test(location.protocol) && !window.ALJ && document.querySelector('link[rel=manifest]')) navigator.serviceWorker.register('sw.js').catch(() => {});
 document.fonts?.ready.then(() => _es.clear());
