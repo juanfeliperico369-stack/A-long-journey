@@ -53,7 +53,7 @@ const enVenta = p => { const l = ['pan', 'fruta', 'grano', 'madera', 'metal', 't
 // dia: kilómetros por día · v: qué tan rápido pasa el paisaje · cap: cuánto carga · gas: plata por tramo
 const VEH = {
   pie: { n: 'A pie', dia: 30, v: 1, cap: 14, gas: 0 }, carretilla: { n: 'Carrito de mano', dia: 28, v: .98, cap: 28, gas: 0, hace: { madera: 6, metal: 2, fibra: 2 }, p: 60, des: 3 },
-  bici: { n: 'Bicicleta', dia: 80, v: 1.6, cap: 18, gas: 0, hace: { metal: 9, tela: 2, fibra: 2 }, p: 130, des: 9 }, triciclo: { n: 'Triciclo de carga', dia: 60, v: 1.45, cap: 36, gas: 0, hace: { metal: 12, madera: 8, tela: 3 }, p: 210, des: 23 },
+  bici: { n: 'Bicicleta', dia: 80, v: 1.6, cap: 18, gas: 0, hace: { metal: 9, tela: 2, fibra: 2 }, p: 90, des: 9 }, triciclo: { n: 'Triciclo de carga', dia: 60, v: 1.45, cap: 36, gas: 0, hace: { metal: 12, madera: 8, tela: 3 }, p: 150, des: 23 },
   moto: { n: 'Moto', dia: 250, v: 2.1, cap: 22, gas: 9, p: 420, des: 33 }, furgo: { n: 'Furgoneta «La Tortuga»', dia: 320, v: 2.35, cap: 60, gas: 16, p: 780, des: 45, hace: { metal: 30, madera: 14, tela: 10 } } };
 const vehAhora = () => TR().modo === 'mar' ? { n: 'En barco', dia: 160, v: 1.55, cap: VEH[S.veh].cap, gas: 0, mar: 1 } : TR().modo === 'nieve' ? { ...VEH.pie, cap: VEH[S.veh].cap, n: 'A pie, con trineo' } : VEH[S.veh];
 const capacidad = () => VEH[S.veh].cap + (S.util.includes('morralon') ? 8 : 0) + (con('wayra') ? 10 : 0);

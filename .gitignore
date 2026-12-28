@@ -7,3 +7,6 @@ llaves/
 android/build/
 android/app/build/
 android/.gradle/
+android/app/src/main/assets/
+escritorio/juego/
+escritorio/salida/
