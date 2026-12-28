@@ -10,7 +10,7 @@
 
 **Reglas:** todo se consigue jugando. Pagar salta pasos y nunca quita un obstáculo puesto a propósito. «Todo abierto» quita los avisos. Nada de cofres, monedas de mentira, cuentas regresivas ni precios que cambian.
 
-**Lo que hay hoy (1.0.0):** nadie cobra nada. «Todo abierto» es un botón gratis y los avisos son de los otros juegos de la casa.
+**Lo que hay hoy (1.1.0):** nadie cobra nada. «Todo abierto» es un botón gratis y los avisos son de los otros juegos de la casa.
 
 ## Simulación a 24 meses
 Es una **estimación con supuestos propios**, no una promesa: 40.000 futuros posibles con semilla fija. Ya descuenta comisiones y US$ 447 de costos de tiendas. No descuenta impuestos ni el trabajo del autor. Se repite con `node tools/negocio-sim.mjs`; los supuestos se cambian ahí.

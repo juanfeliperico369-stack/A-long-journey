@@ -1,14 +1,14 @@
 # Plan vivo · A Long Journey
 
-> Una línea por pedido, con su estado. No es una línea recta: se vuelve atrás a pulir. Al 28‑dic‑2026, versión 1.0.0.
+> Una línea por pedido, con su estado. No es una línea recta: se vuelve atrás a pulir. Al 28‑dic‑2026, versión 1.1.0.
 
 ## Las diez fases
 | # | Fase | Estado | Qué falta |
 |---|---|---|---|
-| 1 | Investigación | Completado | Verificar uno por uno los cien datos curiosos |
+| 1 | Investigación | En proceso | Datos curiosos: 17 paradas verificadas con fuente; faltan 84 |
 | 2 | Desarrollo principal | Completado | — |
 | 3 | Accesibilidad e inclusión | En proceso | Probar con lector de pantalla y con personas reales |
-| 4 | Segundo desarrollo (historia, vuelta infinita, minijuegos) | Completado | Más encuentros: van 25 |
+| 4 | Segundo desarrollo (historia, vuelta infinita, minijuegos) | Completado | — |
 | 5 | Errores | En proceso | Lo que el autor encuentre al jugar |
 | 6 | Tercer desarrollo (propuestas) | Pendiente | Escoger de `PROPUESTAS.md` |
 | 7 | Detalles | Pendiente | Hitos con más detalle de cerca, más animales, más gestos |
@@ -36,7 +36,9 @@
 | Secretos opcionales | Completado | Cinco; ver `BIBLIA.md` § 9 |
 | Español principal | Completado | — |
 | Inglés | Completado | Falta que lo lea un nativo |
-| Portugués, francés, italiano, alemán, ruso, japonés, chino, hindi | En proceso | Interfaz, prólogo y final. Cartas y encuentros salen en inglés: `node tools/idioma.mjs` |
+| Portugués | Completado | Todo, con las cien cartas. Falta que lo lea un nativo |
+| Francés, italiano, alemán, ruso, japonés, chino, hindi | En proceso | Falta traducir los 59 encuentros y las cien cartas, que salen en inglés. Lo demás está: `node tools/idioma.mjs` |
+| Que los encuentros no se repitan tanto | Completado | De 25 a 59; 23 son propios de una región |
 | Un aviso por tramo, 100 como máximo | En proceso | Hoy son avisos de la casa. Una red de anuncios necesita la cuenta del autor |
 | Compras en el celular | Pendiente | Necesita la cuenta de Play. Hoy todo se abre gratis |
 | Donación | En proceso | Falta el enlace del autor en `negocio.json` |

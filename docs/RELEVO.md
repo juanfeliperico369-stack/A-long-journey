@@ -17,14 +17,14 @@
 ## Lo que sigue, en orden
 1. Que el autor lo juegue en un celular real y diga qué está mal. Corregir eso antes que nada.
 2. Unir a `main`, cuando él lo diga, y revisar que Pages, la APK y los programas salgan.
-3. Más encuentros: de 25 a unos 60. Hoy se repiten.
-4. Terminar los ocho idiomas (`node tools/idioma.mjs`).
-5. Verificar los cien datos curiosos con fuente.
-6. Escoger de `docs/PROPUESTAS.md`.
-7. Auditoría externa con `docs/PROMPT-AUDITORIA.md`, aplicar lo que diga y mudar al repositorio privado.
+3. Terminar francés, italiano, alemán, ruso, japonés, chino e hindi, de a uno: encuentros (`node tools/idioma.mjs`) y cartas (`src/contenido/<id>.txt`, con el formato de `pt.txt`).
+4. Verificar los datos curiosos que faltan: 84 paradas (`docs/INVESTIGACION.md` § 3).
+5. Escoger de `docs/PROPUESTAS.md`.
+6. Auditoría externa con `docs/PROMPT-AUDITORIA.md`, aplicar lo que diga y mudar al repositorio privado.
 
 ## Lo que cuesta descubrir
 - El orden de los archivos importa, y comparten nombres: `alza` se declaró dos veces y dañó la cámara.
+- Los archivos de `src/` tienen líneas larguísimas: un comentario `//` en la mitad se traga el resto. Van al final o en línea propia.
 - La vuelta impar va de norte a sur. Usar `desde()`, `hasta()` y `TR()`, nunca el número del tramo a secas.
 - En la portada el juego camina solo: `S.xg` guarda el lugar verdadero.
 - La app de Android no tiene permiso de internet, a propósito. Una red de anuncios obliga a cambiar eso, la privacidad y la ficha de Play.

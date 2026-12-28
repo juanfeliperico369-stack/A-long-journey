@@ -1,5 +1,5 @@
 // Las pantallas. Todo son hojas sobre el camino; una sola abierta a la vez.
-let CU = []; function armarCuento(l) { const t = (l !== 'es' && typeof CUENTO_EN === 'string' && CUENTO_EN) || CUENTO_ES; CU = t.split(/^@\d+\n/m).slice(1).map(x => { const [para, carta, hoy, sabido, oculto] = x.trim().split('|'); return { para, carta, hoy, sabido, oculto }; }); }
+let CU = []; function armarCuento(l) { const t = l === 'es' ? CUENTO_ES : CUENTO[l] || CUENTO.en || CUENTO_ES; CU = t.split(/^@\d+\n/m).slice(1).map(x => { const [para, carta, hoy, sabido, oculto] = x.trim().split('|'); return { para, carta, hoy, sabido, oculto }; }); }
 const capa = $('#capa'), aviso = (t, ms = 4200) => { const p = document.createElement('p'); p.textContent = t; const a = $('#avisos'); a.append(p); while (a.children.length > 2) a.firstChild.remove(); setTimeout(() => p.remove(), ms); };
 const vibra = n => { if (S.aj.vib) try { navigator.vibrate?.(n); } catch { /* sin vibración */ } };
 const decir = t => { if (!S.aj.voz) return; const L = { zh: 'zh-CN', pt: 'pt-BR', es: 'es-CO', en: 'en-US' }[S.aj.idioma] || S.aj.idioma; if (window.ALJ) return ALJ.decir(t, L); if (!window.speechSynthesis) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = L; speechSynthesis.speak(u); };

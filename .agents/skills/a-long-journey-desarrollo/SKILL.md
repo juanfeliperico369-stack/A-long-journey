@@ -20,7 +20,7 @@ description: Trabajar en A Long Journey (repositorio A-long-journey), el juego d
 | `ui.js` | Todas las pantallas: `UI.hoja(html, acciones, opciones)` |
 | `main.js` | Toque, teclado, control, arranque |
 
-Datos: `datos/ruta.json` (paradas, alturas, trazado), `src/contenido/es.txt` y `en.txt` (`@n` y cinco campos con `|`: para, carta, hoy, conocido, poco conocido).
+Datos: `datos/ruta.json` (paradas, alturas, trazado), `src/contenido/` (`es.txt`, `en.txt`, `pt.txt`; un idioma sin archivo usa el inglés) (`@n` y cinco campos con `|`: para, carta, hoy, conocido, poco conocido).
 
 ## Reglas
 1. Todo texto visible pasa por `T('…')`, con el español como llave. Sin eso no se traduce.
@@ -32,7 +32,7 @@ Datos: `datos/ruta.json` (paradas, alturas, trazado), `src/contenido/es.txt` y `
 7. Nunca castigar ni apurar. Las fechas de la familia están en la biblia § 2.
 
 ## Recetas
-- **Encuentro:** una entrada en `ENC`: `b` biomas, `q` quién, `t` qué dice, `o` lista de `[respuesta, resultado, efectos]`.
+- **Encuentro:** una entrada en `ENC`: `b` biomas, `q` quién, `t` qué dice, `o` lista de `[respuesta, resultado, efectos]`. Opcional `r: [desde, hasta]` en paradas. Agregar solo al final: la partida guarda el número.
 - **Idioma:** `node tools/idioma.mjs fr falta.json`, traducir los valores, `node tools/idioma.mjs fr --unir falta.json`.
 - **Estilo:** una entrada en `ESTILO` y su nombre en `COS.lente`.
 - **Android:** `Viaje.java` ofrece `window.ALJ`. Cada método nuevo lleva `@JavascriptInterface`, y el juego debe funcionar sin él.

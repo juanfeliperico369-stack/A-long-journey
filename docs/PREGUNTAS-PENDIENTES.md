@@ -13,5 +13,5 @@ Nada de esto detuvo el trabajo: al lado está lo que se decidió mientras tanto.
 | ¿Red de anuncios desde el primer día? | Se recomienda esperar |
 | ¿Aurora habla en paisa? | De usted casi siempre; de tú o de vos con los cercanos |
 | ¿Se nombra a Meegan? | Sí, como homenaje, en el final y en un secreto |
-| ¿Quién revisa las cartas en inglés y los otros idiomas? | Nadie todavía |
+| ¿Quién revisa las cartas en inglés y los otros idiomas? | Nadie todavía. El portugués, que ya está completo, es el que más lo necesita |
 | ¿Qué nombre legal firma la obra? | «El autor». Nunca se escribe en el repositorio |
